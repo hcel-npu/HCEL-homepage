@@ -7,11 +7,15 @@ sections:
   - block: collection
     content:
       title: Research Projects
+      count: 0
+      sort_by: Weight
+      sort_ascending: true
       filters:
         folders:
           - projects
     design:
       view: card
       columns: 3
+      fill_image: false
       show_read_time: false
 ---
